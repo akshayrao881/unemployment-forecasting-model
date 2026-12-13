@@ -87,4 +87,4 @@ rmarkdown::render("project3-diagnostics/regression_diagnostics.Rmd")
 Render each file from inside its own folder (or set the working directory there) so the CSVs are found.
 
 ## Authors
-Nan Gong, Akshay Rao, Shantanu Surendra Singh, Reshma Thomas. ECON622, Group 2.
+Akshay Rao, Shantanu Surendra Singh, Reshma Thomas, Nan Gong.
